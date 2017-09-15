@@ -25,6 +25,6 @@ Games purchased in **Europe**, **Australia**, or **New Zealand** (or on the EU o
 | German   | `de-DE` |
 | Italian  | `it-IT` |
 | Dutch    | `nl-NL` |
-| Russian  | `ru`    |
+| Russian  | `ru-RU` |
 
 (Note that AU/NZ players are grouped with NA, not EU, for region-locked events such as Splatfests.)

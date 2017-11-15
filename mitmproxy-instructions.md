@@ -17,9 +17,9 @@ The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the me
 
 6. Open the [Nintendo Switch Online](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en) app on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
 
-7. In the mitmweb tab that opened before, look for the line that says `https://app.splatoon2.nintendo.net/?lang=en-US`. Grab the `cookie` value from the Request tab (in the format `iksm_session=xxxxx` where `xxxxx` is your cookie). Open `config.txt` and enter `xxxxx` as the value for `cookie`.
+7. In the mitmweb tab that opened before, look for the line that says `https://app.splatoon2.nintendo.net/?lang=en-US`. Grab the `cookie` value from the Request tab (in the format `iksm_session=xxxxx` where `xxxxx` is your cookie). Copy and paste this into the script when prompted. (Or, enter it manually by opening `config.txt` and entering `xxxxx` as the value for `cookie`.)
 
-   If you do not have a `config.txt` file, the default format is provided below, which you can copy and paste into a new file:
+   The default format for `config.txt` file is provided below for reference:
 
    ```
    {

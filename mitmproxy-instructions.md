@@ -1,4 +1,4 @@
-If an update is made to the Nintendo Switch Online app which breaks the cookie generation part of the script, you may use the following method to intercept your phone's traffic to grab your `iksm_session` cookie from the app.
+The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the method used to log in to Nintendo accounts and, as a result, removed the ability to generate cookies within the script (i.e. without using the app). The following method can be used to intercept your phone's traffic to grab your `iksm_session` cookie from the app.
 
 ### Obtaining your SplatNet cookie using mitmproxy
 

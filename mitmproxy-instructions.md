@@ -25,8 +25,9 @@ The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the me
    {
        "api_key": "",
        "cookie": "",
-       "session_token": "",
        "user_lang": ""
    }
    ```
-   where `api_key` is your stat.ink API key, `cookie` is your `iksm_session` cookie from the app, and `user_lang` is your [[locale|languages]]. `session_token` is no longer used.
+   where `api_key` is your stat.ink API key, `cookie` is your `iksm_session` cookie from the app, and `user_lang` is your [[locale|languages]]. The `session_token` key present in previous versions of splatnet2statink is no longer used and will be ignored.
+
+   See the [[custom keys]] page for other optional keys that you may manually include.

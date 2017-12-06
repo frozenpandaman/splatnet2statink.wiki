@@ -14,6 +14,6 @@ An example `config.txt` with all custom keys enabled is provided below for refer
        "api_key": "",
        "cookie": "",
        "user_lang": "",
-       "ignore_private": true
+       "ignore_private": "true"
    }
    ```

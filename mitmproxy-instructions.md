@@ -10,7 +10,7 @@ The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the me
 (Mac) Go to System Preferences > Network > Wi-Fi > Advanced… > TCP/IP > IPv4 Address.  
 (Windows) Run `ipconfig` from Command Prompt/PowerShell and look under "IPv4 Address."
 
-4. (Android) Go to Settings > Wi-Fi > long press to modify network. Set proxy to "Manual" under advanced options. For proxy hostname, enter your computer's internal IP from before. The port should display as 8080 by default.  
+4. (Android) Go to Settings > Wi-Fi > long press to modify network. Set proxy to "Manual" under advanced options. For proxy hostname, enter your computer's internal IP from before and enter the port as 8080.
 (iOS) Go to Settings > Wi-Fi > tap on network name or info icon. Chose "Manual" under HTTP proxy. For server, enter your computer's internal IP from before and enter the port as 8080.
 
 5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download/install the certificate for your device.

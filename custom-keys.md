@@ -6,6 +6,7 @@ If you'd like to request official support for your custom feature so that it may
 
 * `ignore_private`: Ignores all private battle results and does not upload them to stat.ink.
   * Intended for those running the script as a daemon (i.e. running 24/7 on a VPS, Raspberry Pi, etc.) so that they may participate in gear swap/non-serious private lobbies without having to manually start/stop the script or delete each battle afterward.
+  * For more information, see [@emaame](https://github.com/emaame)'s guide [here](https://emaame.github.io/splatnet2statink_runs_as_daemon.en.html).
 
 
 An example `config.txt` with all custom keys enabled is provided below for reference:

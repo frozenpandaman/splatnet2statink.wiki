@@ -10,14 +10,16 @@ The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the me
 (Mac) Go to System Preferences > Network > Wi-Fi > Advanced… > TCP/IP > IPv4 Address.  
 (Windows) Run `ipconfig` from Command Prompt/PowerShell and look under "IPv4 Address."
 
-4. (Android) Go to Settings > Wi-Fi > long press to modify network. Set proxy to "Manual" under advanced options. For proxy hostname, enter your computer's internal IP from before and enter the port as 8080.  
-(iOS) Go to Settings > Wi-Fi > tap on network name or info icon. Chose "Manual" under HTTP proxy. For server, enter your computer's internal IP from before and enter the port as 8080.
+4. (Android) Go to Settings > Wi-Fi > long press to modify network. Set Proxy to "Manual" under advanced options. For Proxy hostname, enter your computer's internal IP from before and enter the port as 8080.  
+(iOS) Go to Settings > Wi-Fi > tap on network name or info icon. Chose "Manual" under HTTP proxy. For Server, enter your computer's internal IP from before and enter the port as 8080.
 
 5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download/install the certificate for your device. (only needs to be done once)
 
-6. Open the [Nintendo Switch Online](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en) app on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
+6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en), [iOS](https://itunes.apple.com/us/app/nintendo-switch-online/id1234806557?mt=8)) on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
 
 7. In the mitmweb tab that opened before, look for the line that says `https://app.splatoon2.nintendo.net/?lang=en-US`. Grab the `cookie` value from the Request tab (in the format `iksm_session=xxxxx` where `xxxxx` is your cookie). Copy and paste this into the script when prompted. (Or, enter it manually by opening `config.txt` and entering `xxxxx` as the value for `cookie`.)
+
+8. Return your phone Wi-Fi settings back to normal (i.e. set Proxy back to "None").
 
    The default format for `config.txt` file is provided below for reference:
 

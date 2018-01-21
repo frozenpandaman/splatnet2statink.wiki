@@ -7,7 +7,6 @@ If you'd like to request official support for your custom feature so that it may
 * `ignore_private`: Ignores all private battle results and does not upload them to stat.ink.
   * May be used when running the script as a cron job or as a daemon. See the [[automation]] page for more information.
 
-
 An example `config.txt` with all custom keys enabled is provided below for reference:
    ```
    {

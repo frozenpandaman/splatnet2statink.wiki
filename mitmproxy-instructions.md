@@ -13,7 +13,9 @@ The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the me
 4. (Android) Go to Settings > Wi-Fi > long press to modify network. Set Proxy to "Manual" under advanced options. For Proxy hostname, enter your computer's internal IP from before and enter the port as 8080.  
 (iOS) Go to Settings > Wi-Fi > tap on network name or info icon. Chose "Manual" under HTTP proxy. For Server, enter your computer's internal IP from before and enter the port as 8080.
 
-5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download/install the certificate for your device. (only needs to be done once)
+5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download/install the certificate for your device. (only needs to be done once)  
+(iOS) Go to Settings > General > About > Certificate Trust Settings (this is at the bottom of the menu) > enable full trust for root certificates for the mitmproxy certificates.  
+For more instructions, see [this page](https://docs.mitmproxy.org/stable/concepts-certificates/) and scroll down to "Installing the mitmproxy CA certificate manually".
 
 6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en), [iOS](https://itunes.apple.com/us/app/nintendo-switch-online/id1234806557?mt=8)) on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
 

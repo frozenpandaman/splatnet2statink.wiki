@@ -10,7 +10,7 @@ Sending a [POST request](https://en.wikipedia.org/wiki/POST_\(HTTP\)) to the API
 
 The goal of the API request is to return a value `f` that can be sent to Nintendo to generate an `iksm_session` cookie, which can be used to access SplatNet information (e.g. stage rotation, shop, user battles) or [view SplatNet from a web browser](https://github.com/frozenpandaman/splatnet2statink#accessing-splatnet-2-from-your-browser).
 
-![flowchart](https://elifessler.com/s2s/api/flow.png)
+[![flowchart](https://elifessler.com/s2s/api/flow.png)](https://elifessler.com/s2s/api/flow.png)
 
 * An `iksm_session` cookie can be generated *only by Nintendo* via an `f` token.
 * An `f` token can be generated *by anyone*, given the key and a user's `id_token` (this is the API's purpose).

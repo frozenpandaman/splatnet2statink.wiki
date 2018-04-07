@@ -1,7 +1,10 @@
 # splatnet2statink API documentation
 
 **`POST https://elifessler.com/s2s/api/gen`**
- * Request body: The key `naIdToken` and a corresponding value.
+ * Request body: The key `naIdToken` and a corresponding value in JSON format:  
+    ```
+    { "naIdToken": "..." }
+    ```
  * Response: An `f` token. (Content-Type: `application/json`)
 
 ## How it works

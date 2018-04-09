@@ -1,4 +1,4 @@
-The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the method used to log in to Nintendo accounts and, as a result, removed the ability to generate cookies within the script (i.e. without using the app). The following method can be used to intercept your phone's traffic to grab your `iksm_session` cookie from the app.
+The following method can be used to intercept your phone's traffic to grab your `iksm_session` cookie from the app.
 
 ### Obtaining your SplatNet cookie using mitmproxy
 
@@ -27,9 +27,10 @@ The v1.1.0 update to the Nintendo Switch Online app unfortunately changed the me
    {
        "api_key": "",
        "cookie": "",
+       "session_token": "",
        "user_lang": ""
    }
    ```
-   where `api_key` is your stat.ink API key, `cookie` is your `iksm_session` cookie from the app, and `user_lang` is your [[locale|languages]]. The `session_token` key present in previous versions of splatnet2statink is no longer used and will be ignored.
+   where `api_key` is your stat.ink API key, `cookie` is your `iksm_session` cookie, `session_token` is your account token used to generate cookies (should be blank if user is manually acquiring cookies from the app), and `user_lang` is your [[locale|languages]].
 
    See the [[custom keys]] page for other optional keys that you may manually include.

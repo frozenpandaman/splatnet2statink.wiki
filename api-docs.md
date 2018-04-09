@@ -43,7 +43,7 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 ## Integration and use
 
-If you wish use this API in your app, you must: 1) contact me to receive explicit permission, 2) use a unique and properly-formatted user agent string for all requests, 3) transparently and aggressively communicate to users that this involves making a request to a non-Nintendo server, and 4) provide an alternative method or workaroud in your app, e.g. allow for and provide/link to adequate instruction on how to use [[mitmproxy|mitmproxy instructions]] to obtain the cookie instead.
+If you wish use this API in your app, you must: 1) contact me to let me know & receive permission, 2) use a unique and properly-formatted user agent string with version number for all requests, 3) transparently and aggressively communicate to users that this involves making a request to a non-Nintendo server, and 4) provide an alternative method or workaround in your app, e.g. allow for and provide/link to adequate instruction on how to use [[mitmproxy|mitmproxy instructions]] to obtain the cookie instead.
 
 ## Disclaimer
 

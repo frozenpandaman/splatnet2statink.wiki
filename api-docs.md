@@ -1,11 +1,24 @@
 # splatnet2statink API documentation
 
 **`POST https://elifessler.com/s2s/api/gen`**
- * Request body: The key `naIdToken` and a corresponding value in JSON format, using the `application/x-www-form-urlencoded` content type:  
-    ```
-    { "naIdToken": "your_token_here" }
-    ```
- * Response: An `f` token. (Content-Type: `application/json`)
+ * Request:
+    * Content-Type: `application/x-www-form-urlencoded`
+    * User-Agent: `user_agent/version.num`
+    * Body: `{ "naIdToken": "your_token" }`
+ * Response: An `f` token.
+    * Content-Type: `application/json`
+
+### Examples
+
+```
+>>> import requests
+>>> r = requests.post("https://elifessler.com/s2s/api/gen",
+         headers={'User-Agent': "user_agent/version.num"}, data={'naIdToken': "your_token"})
+```
+
+```
+$ curl -X POST -d "naIdToken=your_token" https://elifessler.com/s2s/api/gen
+```
 
 ## How it works
 

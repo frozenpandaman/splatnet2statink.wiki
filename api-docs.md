@@ -13,7 +13,8 @@
 ```
 >>> import requests
 >>> r = requests.post("https://elifessler.com/s2s/api/gen",
-         headers={'User-Agent': "user_agent/version.num"}, data={'naIdToken': "your_token"})
+         headers={'User-Agent': "user_agent/version.num"},
+         data={'naIdToken': "your_token"})
 ```
 
 ```

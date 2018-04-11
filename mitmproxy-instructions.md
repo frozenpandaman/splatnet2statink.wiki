@@ -2,7 +2,7 @@ The following method can be used to intercept your phone's traffic to grab your 
 
 ### Obtaining your SplatNet cookie using mitmproxy
 
-1. Download mitmproxy by following the instructions for your operating system [here](http://docs.mitmproxy.org/en/stable/install.html). Releases for Mac, Windows, and Linux can be found [here](https://github.com/mitmproxy/mitmproxy/releases). If you're on macOS and have [Homebrew](https://python-guide-pt-br.readthedocs.io/en/latest/starting/install3/osx/) installed, you can run `brew install mitmproxy`.
+1. Download mitmproxy by following the instructions for your operating system [here](https://docs.mitmproxy.org/stable/overview-installation/). Releases for Mac, Windows, and Linux can be found [here](https://github.com/mitmproxy/mitmproxy/releases). If you're on macOS and have [Homebrew](http://docs.python-guide.org/en/latest/starting/install3/osx/) installed, you can run `brew install mitmproxy`.
 
 2. Run `mitmweb` by clicking on the downloaded/installed file. You can also navigate to the folder and run `./mitmweb` from the command line.
 

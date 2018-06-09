@@ -14,7 +14,7 @@ The following method can be used to intercept your phone's traffic to grab your 
 (iOS) Go to Settings > Wi-Fi > tap on network name or info icon. Chose "Manual" under HTTP proxy. For Server, enter your computer's internal IP from before and enter the port as 8080.
 
 5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download/install the certificate for your device (only needs to be done once). On iOS (10.3 and later), you'll also need to navigate to Settings > General > About > Certificate Trust Settings, and turn on trust under "Enable full trust for root certificates."  
-For more instructions, see [this page](https://docs.mitmproxy.org/stable/concepts-certificates/) and scroll down to "Installing the mitmproxy CA certificate manually".
+For more information, see the [certificates page](https://docs.mitmproxy.org/stable/concepts-certificates/) on the mitmproxy docs website and scroll down to "Installing the mitmproxy CA certificate manually."
 
 6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en), [iOS](https://itunes.apple.com/us/app/nintendo-switch-online/id1234806557?mt=8)) on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
 

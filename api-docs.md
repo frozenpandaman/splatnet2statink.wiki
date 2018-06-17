@@ -34,7 +34,7 @@ The goal of the API request is to return a value `f` that can be sent to Nintend
 * A user's `id_token` can be generated *only by Nintendo* based on their `session_token`.
 * A user's `session_token` can be generated *only by Nintendo* given their username (NNID/email), password, and manual confirmation (button press on the website).
 
-As shown and described above, making a valid request to the splatnet2statink API entails sending your `id_token` to the API – however, *no other information, including `session_token`, username, or password, is sent*. Usernames and passwords are far removed from where the API comes into play and are never readable by anyone but you. You can verify this by viewing the source code of [iksm.py](iksm.py).
+As shown and described above, making a valid request to the splatnet2statink API entails sending your `id_token` to the API – however, *no other information, including `session_token`, username, or password, is sent*. Usernames and passwords are far removed from where the API comes into play and are never readable by anyone but you. You can verify this by viewing the source code of [iksm.py](https://github.com/frozenpandaman/splatnet2statink/blob/master/iksm.py).
 
 For more information, see https://github.com/ZekeSnider/NintendoSwitchRESTAPI.
 

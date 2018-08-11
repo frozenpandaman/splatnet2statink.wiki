@@ -59,6 +59,8 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 If you wish use this API in your app, you must: 1) contact me to let me know & receive permission, 2) use a unique and properly-formatted user agent string with version number for all requests, 3) transparently and aggressively communicate to users that this involves making a request to a non-Nintendo server, and 4) provide an alternative method or workaround in your app, e.g. allow for and provide/link to adequate instruction on how to use [[mitmproxy|mitmproxy instructions]] to obtain the cookie instead.
 
+Note that, unless you need player-specific data such as a battle record – i.e. if you're just dealing with stuff like stage rotation, the SplatNet Gear Shop, Splatfest info, etc. – the [splatoon2.ink API](https://github.com/misenhower/splatoon2.ink/wiki/Data-access-policy) should also serve your purposes while being a bit simpler.
+
 ## Disclaimer
 
 You use this script and the splatnet2statink API at your own risk. None of the creators or contributors of splatnet2statink are responsible for anything that happens to your account as a result of using or running this script or making any requests to the API.

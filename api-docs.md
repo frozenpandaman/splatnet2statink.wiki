@@ -57,7 +57,9 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 ## Integration and use
 
-If you wish use this API in your app, you must: 1) contact me to let me know & receive permission, 2) use a unique and properly-formatted user agent string with version number for all requests, 3) transparently and aggressively communicate to users that this involves making a request to a non-Nintendo server, and 4) provide an alternative method or workaround in your app, e.g. allow for and provide/link to adequate instruction on how to use [[mitmproxy|mitmproxy instructions]] to obtain the cookie instead.
+If you wish use this API in your app or service, you must: 1) contact me to let me know, 2) use a unique and properly-formatted user agent string with version number for all requests, 3) transparently communicate to users that this involves making a request to a non-Nintendo server, and 4) provide an alternative method or workaround in your app, e.g. allow for and provide/link to adequate instruction on how to use [[mitmproxy|mitmproxy instructions]] to obtain and manually enter the cookie instead.
+
+Your app or service must provided free of charge, and should not ask for donations to unlock features. To avoid unwanted negative attention from Nintendo, we strongly discourage displaying ads to users, which are also a detriment to users' experiences (and are unlikely to make much money anyway, given the niche nature of the service).
 
 Note that, unless you need player-specific data such as a battle record – i.e. if you're just dealing with stuff like stage rotation, the SplatNet Gear Shop, Splatfest info, etc. – the [splatoon2.ink API](https://github.com/misenhower/splatoon2.ink/wiki/Data-access-policy) should also serve your purposes while being a bit simpler.
 

@@ -1,3 +1,7 @@
+**Update – September 2018:** The following instructions only work for version 1.1.2 of the app and below. The v1.4.1 update added [certificate pinning](https://docs.mitmproxy.org/stable/concepts-certificates/#certificate-pinning), which prevents mitmproxy from working. Manually install an old version of the app (.apk on Android, .ipa on iOS) to continue using this method.
+
+---
+
 The following method can be used to intercept your phone's traffic to grab your `iksm_session` cookie from the app.
 
 ### Obtaining your SplatNet cookie using mitmproxy

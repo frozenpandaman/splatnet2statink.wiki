@@ -1,4 +1,4 @@
-**Update – September 2018:** The following instructions only work for version 1.1.2 of the app and below. The v1.4.1 update added [certificate pinning](https://docs.mitmproxy.org/stable/concepts-certificates/#certificate-pinning), which prevents mitmproxy from working. Manually install an old version of the app (.apk on Android, .ipa on iOS) to continue using this method.
+**Update – September 2018:** The v1.4.1 update to the Nintendo Switch Online app added [certificate pinning](https://docs.mitmproxy.org/stable/concepts-certificates/#certificate-pinning) – this prevents mitmproxy from working on Android 7.0 and higher, which include the Network Security Configuration feature. iOS and older Android versions still work. If you do not have an iOS device, you can use an Android emulator such as Nox (which comes with Android 4.4.2) to follow the instructions below.
 
 ---
 

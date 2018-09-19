@@ -1,4 +1,6 @@
-**Update – September 2018:** The v1.4.1 update to the Nintendo Switch Online app added [certificate pinning](https://docs.mitmproxy.org/stable/concepts-certificates/#certificate-pinning) which prevents mitmproxy from working on Android 7.0 and above due to the Network Security Configuration feature. Use iOS or an older version of Android (either on a real device or emulator, e.g. Nox, which comes with Android 4.4.2) to follow the instructions below.
+**Update – September 2018:** The v1.4.1 update to the Nintendo Switch Online app changed the method used to log in to Nintendo accounts; for the time being, we are no longer able to generate cookies within the script (i.e. without using the app).
+
+This update also added [certificate pinning](https://docs.mitmproxy.org/stable/concepts-certificates/#certificate-pinning) which prevents mitmproxy from working on Android 7.0 and above due to the Network Security Configuration feature. Use iOS or an older version of Android (either on a real device or emulator, e.g. Nox, which comes with Android 4.4.2) to follow the instructions below.
 
 ---
 

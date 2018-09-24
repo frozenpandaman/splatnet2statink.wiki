@@ -56,7 +56,7 @@ To prevent abuse, API requests will be logged and stored with the following info
    * 400 (Bad Request): if the request body was incorrect
    * 403 (Forbidden): if a request made was made with an insecure connection or disallowed user agent
    * 405 (Method Not Allowed): if a method other than POST was attempted
-   * 429 (Too Many Requests): if a user has made too many recent requests
+   * 429 (Too Many Requests): if the API has received too many recent requests
    * 503 (Service Unavailable): if the API is under maintenance
 
 No other data, such as any information about a user's account, a user's `id_token` (`naIdToken`), or the returned `f` value, is logged or stored. In addition, it is not possible to use either sent or stored data to identify which account/user performed a request, to view any meaningful information about a user, or to gain access to an account.

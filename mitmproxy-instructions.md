@@ -1,6 +1,6 @@
 **Update – September 2018:** The v1.4.1 update to the Nintendo Switch Online app changed the method used to log in to Nintendo accounts; for the time being, we are no longer able to generate cookies within the script (i.e. without using the app).
 
-The new version of the app also [targets a higher API level](https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html) due to requirements from Google, which prevents mitmproxy from working on Android 7.0 and above. Use iOS or an older version of Android (either on a real device or emulator, e.g. Nox, which comes with Android 4.4.2) to follow the instructions below.
+The new version of the app also [targets a higher API level](https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html) due to requirements from Google – this prevents mitmproxy from working on Android 7.0 and above. Use either iOS or an older version of Android (on a real device or emulator, e.g. [Nox](https://www.bignox.com/), which comes with Android 4.4.2) to follow the instructions below.
 
 ---
 

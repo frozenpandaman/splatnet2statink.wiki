@@ -1,5 +1,7 @@
 splatnet2statink may be configured to run automatically, either as a [cron job](https://en.wikipedia.org/wiki/Cron) or as a [daemon](https://en.wikipedia.org/wiki/Daemon_\(computing\)).
 
+**If you run this script automatically, please set it to auto-accept any updates and monitor it regularly.**
+
 ## cron
 
 Running splatnet2statink with `-r` uploads any new, unuploaded battles since last run and exits. Schedule this to run at a regular interval or time of day. No more than 50 battles should be played in between runs to prevent loss of battle data.

@@ -1,4 +1,4 @@
-**The API is currently offline as the `f` generation method has changed. See [here](https://github.com/frozenpandaman/splatnet2statink/issues/56) for more information.**
+**The API is currently offline as the `f` generation method has changed. See [here](https://github.com/frozenpandaman/splatnet2statink/issues/62) for more information.**
 
 ---
 

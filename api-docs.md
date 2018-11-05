@@ -63,7 +63,7 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 ## Rate limits & error messages
 
-The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are limited at 2 per minute. If you receive an error, please wait ~30 seconds before trying again.
+The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are limited to two per minute. If you receive an error, please wait ~30 seconds before trying again.
 
 Error messages returned will be of the form `{"error": "Error text"}`.
 

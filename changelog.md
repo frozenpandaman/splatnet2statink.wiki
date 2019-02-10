@@ -50,7 +50,7 @@ See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/comm
 * Gear & ability recognition (now supported by stat.ink API v2)
 
 #### v0.0.54 (October 13, 2017)
-* Monitoring mode (`-m` flag)
+* Monitoring mode (`-M` flag)
 * Ability to find previously-unuploaded battles (`-r` flag)
 * Database auto-update functionality
 

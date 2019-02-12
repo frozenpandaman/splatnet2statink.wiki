@@ -1,4 +1,6 @@
-splatnet2statink may be configured to run automatically, either as a [cron job](https://en.wikipedia.org/wiki/Cron) or as a [daemon](https://en.wikipedia.org/wiki/Daemon_\(computing\)), or with other services. **If you run this script automatically, please set it to auto-accept any updates and monitor it regularly.**
+splatnet2statink may be configured to run automatically, either as a [cron job](https://en.wikipedia.org/wiki/Cron) or as a [daemon](https://en.wikipedia.org/wiki/Daemon_\(computing\)), or with other services.
+
+**If you run this script automatically, please set it to auto-accept any updates and monitor it regularly.**
 
 ## cron
 

@@ -2,6 +2,9 @@ See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/comm
 
 ---
 
+#### v1.4.2 (February 15, 2019)
+* Support for bundled installations (downloadable [executables](https://github.com/frozenpandaman/splatnet2statink/releases) without a Python environment)
+
 #### v1.4.0 (February 3, 2019)
 * Working autologin using new [[splatnet2statink & flapg APIs|api docs]]
 

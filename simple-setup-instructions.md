@@ -1,4 +1,4 @@
-As of v1.4.2, pre-compiled executables are available for splatnet2statink. These downloadable versions of the script include Python and all required packages, so you don't have to install anything separately. Only the most recent version of the script is available to download.
+As of v1.4.2, pre-compiled executables are available for splatnet2statink. These downloadable versions of the script include Python and all required packages, so you don't have to install anything separately. Only the most recent version of the script (excluding minor updates) is available to download.
 
 **NOTE: Please attempt the [regular setup instructions](https://github.com/frozenpandaman/splatnet2statink#setup-instructions) before proceeding** – installing Python is simple and is the recommended way to run the script, and makes obtaining future updates much easier!
 

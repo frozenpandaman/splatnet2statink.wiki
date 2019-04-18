@@ -1,3 +1,5 @@
+**Update – April 2019:** The v1.5.0 update to the Nintendo Switch Online app changed the method used to log in to Nintendo accounts; for the time being, we are no longer able to generate cookies within the script (i.e. without using the app). Please follow the instructions below to obtain your `iksm_session` cookie manually.
+
 **Update – September 2018:** The v1.4.1 update to the Nintendo Switch Online app [targets a higher API level](https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html) due to requirements from Google – this prevents mitmproxy from working on Android 7.0 and above. Use either iOS or an older version of Android (on either a real device or emulator, e.g. [Nox](https://www.bignox.com/), which comes with Android 4.4.2) to follow the instructions below. See [this gif](https://github.com/frozenpandaman/splatnet2statink/issues/62#issuecomment-436597005) for an example of how to easily and efficiently use the Nox emulator.
 
 ---

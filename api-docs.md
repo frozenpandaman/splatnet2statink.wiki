@@ -1,3 +1,7 @@
+**The API is currently offline as the `f` generation method has changed. See [here](https://github.com/frozenpandaman/splatnet2statink/issues/79) and [here](https://github.com/frozenpandaman/splatnet2statink/wiki/mitmproxy-instructions) for more information.**
+
+---
+
 **Update – February 2019:** This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
 
 ---

@@ -2,6 +2,9 @@ See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/comm
 
 ---
 
+#### v1.5.0 (April 29, 2019)
+* Fixed autologin & updated flapg API integration
+
 #### v1.4.2 (February 15, 2019)
 * Bundled installation support (made [pre-compiled executables](https://github.com/frozenpandaman/splatnet2statink/releases) available for download)
 

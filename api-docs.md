@@ -1,7 +1,3 @@
-**The API is currently offline as the `f` generation method has changed. See [here](https://github.com/frozenpandaman/splatnet2statink/issues/79) and [here](https://github.com/frozenpandaman/splatnet2statink/wiki/mitmproxy-instructions) for more information.**
-
----
-
 **Update – February 2019:** This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
 
 ---
@@ -37,6 +33,8 @@ This hash can then be passed to the flapg API (an Android server emulating the N
 
 The goal of these combined API requests is to ultimately return a value `f` that can be sent to Nintendo to generate an `iksm_session` cookie, which is used to access SplatNet information (e.g. stage rotation, shop, user battles) or [view SplatNet from a web browser](https://github.com/frozenpandaman/splatnet2statink#accessing-splatnet-2-from-your-browser).
 
+_Note that as of v1.5.0 of the script, released in April 2019, the below flowchart is slightly outdated. The flapg API now returns multiple tokens that are used to further authenticate with Nintendo at a second, later point in the process._
+
 [![flowchart](https://elifessler.com/s2s/api/flow.png)](https://elifessler.com/s2s/api/flow.png)
 
 * An `iksm_session` cookie can be generated *only by Nintendo* via an `f` token.
@@ -56,10 +54,12 @@ The splatnet2statink API must be used in conjunction with [@NexusMine](https://t
 **`GET https://flapg.com/ika2/api/login`**
  * Headers:
     * `x-token`: Your `id_token`
-	* `x-time`: Unix epoch timestamp
-	* `x-guid`: Any UUID
-	* `x-hash`: The `hash` value returned by the s2s API
- * Response: An `f` token.
+    * `x-time`: Unix epoch timestamp
+    * `x-guid`: Any UUID
+    * `x-hash`: The `hash` value returned by the s2s API
+    * `x-ver`: 2
+    * `x-iid`: Random characters
+ * Response: Various tokens for authentication (including `f`, within the `login_nso` object).
     * Content-Type: `application/json`
 
 The timestamp and UUID headers must be the same as those used in previous requests to Nintendo servers.

@@ -2,7 +2,7 @@ See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/comm
 
 ---
 
-#### v1.5.3 (August 10, 2019)
+#### v1.5.3 (August 5, 2019)
 * Support for Private Splatfest battles & weapon freshness
 * Updated headers needed for Nintendo login step
 

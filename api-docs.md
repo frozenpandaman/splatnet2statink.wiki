@@ -51,15 +51,15 @@ For more information, see https://github.com/ZekeSnider/NintendoSwitchRESTAPI.
 
 The splatnet2statink API must be used in conjunction with [@NexusMine](https://twitter.com/NexusMine)'s flapg API in order to generate `f` tokens.
 
-**`GET https://flapg.com/ika2/api/login`**
+**`GET https://flapg.com/ika2/api/login?public`**
  * Headers:
     * `x-token`: Your `id_token`
     * `x-time`: Unix epoch timestamp
     * `x-guid`: Any UUID
     * `x-hash`: The `hash` value returned by the s2s API
-    * `x-ver`: 2
-    * `x-iid`: Random characters
- * Response: Various tokens for authentication (including `f`, within the `login_nso` object).
+    * `x-ver`: 3
+    * `x-iid`: `"nso"`
+ * Response: Various tokens for authentication (including `f`, within the `result` object).
     * Content-Type: `application/json`
 
 The timestamp and UUID headers must be the same as those used in previous requests to Nintendo servers.

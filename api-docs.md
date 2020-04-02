@@ -33,7 +33,7 @@ This hash can then be passed to the flapg API (an Android server emulating the N
 
 The goal of these combined API requests is to ultimately return a value `f` that can be sent to Nintendo to generate an `iksm_session` cookie, which is used to access SplatNet information (e.g. stage rotation, shop, user battles) or [view SplatNet from a web browser](https://github.com/frozenpandaman/splatnet2statink#accessing-splatnet-2-from-your-browser).
 
-_Note that as of v1.5.0 of the script, released in April 2019, the below flowchart is slightly outdated. The flapg API must be called twice and now returns multiple tokens that are used to further authenticate with Nintendo at a second, later point in the process._
+_Note: Due to NSO app updates in April 2019 (v1.5.0 of the script) and again in March 2020 (v.1.5.4), the below flowchart is slightly outdated. The flapg API must be called twice, in two separate steps, and now returns multiple tokens that are used to further authenticate with Nintendo at a second, later point in the process._
 
 [![flowchart](https://elifessler.com/s2s/api/flow.png)](https://elifessler.com/s2s/api/flow.png)
 

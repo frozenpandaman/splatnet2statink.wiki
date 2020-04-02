@@ -33,7 +33,7 @@ This hash can then be passed to the flapg API (an Android server emulating the N
 
 The goal of these combined API requests is to ultimately return a value `f` that can be sent to Nintendo to generate an `iksm_session` cookie, which is used to access SplatNet information (e.g. stage rotation, shop, user battles) or [view SplatNet from a web browser](https://github.com/frozenpandaman/splatnet2statink#accessing-splatnet-2-from-your-browser).
 
-_Note that as of v1.5.0 of the script, released in April 2019, the below flowchart is slightly outdated. The flapg API now returns multiple tokens that are used to further authenticate with Nintendo at a second, later point in the process._
+_Note that as of v1.5.0 of the script, released in April 2019, the below flowchart is slightly outdated. The flapg API must be called twice and now returns multiple tokens that are used to further authenticate with Nintendo at a second, later point in the process._
 
 [![flowchart](https://elifessler.com/s2s/api/flow.png)](https://elifessler.com/s2s/api/flow.png)
 
@@ -85,7 +85,7 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 ## Rate limits & error messages
 
-The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are limited to two per minute. If you receive an error, please wait ~30 seconds before trying again.
+The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are globally limited to four per minute. If you receive an error, please wait ~30 seconds before trying again.
 
 Error messages returned will be of the form `{"error": "Error text"}`.
 
@@ -95,7 +95,7 @@ If you wish use this API in your app or service, you must: 1) contact me to let 
 
 Your app or service must provided free of charge, and should not ask for donations to unlock features. To avoid unwanted negative attention from Nintendo, we strongly discourage displaying ads to users, which are also a detriment to users' experiences (and are unlikely to make much money, given the niche nature of the service).
 
-Note that, unless you need player-specific data such as a battle record – i.e. if you're just dealing with stuff like stage rotation, the SplatNet Gear Shop, Splatfest info, etc. – the [splatoon2.ink API](https://github.com/misenhower/splatoon2.ink/wiki/Data-access-policy) should also serve your purposes while being a bit simpler.
+Note that, unless you need player-specific data such as a battle record – i.e. if you're just dealing with stuff like stage rotation, the SplatNet Gear Shop, Splatfest info, etc. – the [splatoon2.ink API](https://github.com/misenhower/splatoon2.ink/wiki/Data-access-policy) will also serve your purposes while being significantly simpler.
 
 ## Disclaimer
 

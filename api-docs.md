@@ -58,7 +58,7 @@ The splatnet2statink API must be used in conjunction with [@NexusMine](https://t
     * `x-guid`: Any UUID
     * `x-hash`: The `hash` value returned by the s2s API
     * `x-ver`: 3
-    * `x-iid`: `"nso"`
+    * `x-iid`: `"nso"` or `"app"`
  * Response: Various tokens for authentication (including `f`, within the `result` object).
     * Content-Type: `application/json`
 

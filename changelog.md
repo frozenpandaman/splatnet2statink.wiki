@@ -1,13 +1,16 @@
-See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, or other miscellaneous changes.
+See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, or other miscellaneous adjustments.
 
 ---
+
+#### v1.5.5 (July 26, 2020)
+* Updated headers for Nintendo login step
 
 #### v1.5.4 (March 16, 2020)
 * Updated API calls & headers for Nintendo login step
 
 #### v1.5.3 (August 5, 2019)
 * Support for Private Splatfest battles & weapon freshness
-* Updated headers needed for Nintendo login step
+* Updated headers for Nintendo login step
 
 #### v1.5.0 (April 29, 2019)
 * Fixed autologin & updated flapg API integration

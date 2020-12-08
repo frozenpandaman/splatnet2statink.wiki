@@ -2,6 +2,9 @@ See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/comm
 
 ---
 
+#### v1.5.7 (December 7, 2020)
+* Updated headers for Nintendo login step
+
 #### v1.5.6 (September 15, 2020)
 * Updated headers for Nintendo login step
 

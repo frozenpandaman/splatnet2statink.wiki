@@ -15,10 +15,11 @@
 ### Examples
 
 ```
->>> import requests
+>>> import requests, time
+>>> now = int(time.time())
 >>> r = requests.post("https://elifessler.com/s2s/api/gen2",
-         headers={'User-Agent': "user_agent/version.num"},
-         data={'naIdToken': "your_token", 'timestamp': "unixtime"})
+          headers={'User-Agent': "myAppName/0.1"},
+          data={'naIdToken': "your_token", 'timestamp': now})
 ```
 
 ```
@@ -49,7 +50,7 @@ For more information, see https://github.com/ZekeSnider/NintendoSwitchRESTAPI.
 
 ### The flapg API
 
-The splatnet2statink API must be used in conjunction with [@NexusMine](https://twitter.com/NexusMine)'s flapg API in order to generate `f` tokens.
+The splatnet2statink API must be used in conjunction with [@NexusMine](https://twitter.com/NexusMine)'s flapg API in order to generate `f` tokens. Please reach out for prior approval.
 
 **`GET https://flapg.com/ika2/api/login?public`**
  * Headers:
@@ -87,7 +88,9 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are globally limited to four per minute. If you receive an error, please wait ~30 seconds before trying again.
 
-Error messages returned will be of the form `{"error": "Error text"}`.
+If using splatnet2statink to access the API, please use an updated version, or an error will be returned. This prevents bad requests from being sent to Nintendo's servers (who also require the use of an updated version of the NSO app).
+
+Error messages will be of the form `{"error": "Error text"}`.
 
 ## Integration and use
 

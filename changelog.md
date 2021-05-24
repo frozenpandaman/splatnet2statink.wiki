@@ -1,18 +1,8 @@
-See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, or other miscellaneous adjustments.
+See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, updates for authentication and cookie generation, or other miscellaneous adjustments.
 
 ---
-
-#### v1.5.8 (February 16, 2021)
-* Updated headers for Nintendo login step
-
-#### v1.5.7 (December 7, 2020)
-* Updated headers for Nintendo login step
-
-#### v1.5.6 (September 15, 2020)
-* Updated headers for Nintendo login step
-
-#### v1.5.5 (July 26, 2020)
-* Updated headers for Nintendo login step
+#### v1.5.11 (May 19, 2021)
+* Current version (with updated headers for Nintendo login step – matching NSO app v1.11.0)
 
 #### v1.5.4 (March 16, 2020)
 * Updated API calls & headers for Nintendo login step

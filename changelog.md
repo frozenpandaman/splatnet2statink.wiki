@@ -1,8 +1,9 @@
 See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, updates for authentication and cookie generation, or other miscellaneous adjustments.
 
 ---
-#### v1.5.13 (September 28, 2021)
-* Current version (with updated headers for Nintendo login step – matching NSO app v1.13.0)
+#### v1.6.0 (October 22, 2021)
+* Updated headers for Nintendo login step – matching NSO app v1.13.2
+* Soft-add `packaging` dependency due to `distutils` deprecation in Python 3.10
 
 #### v1.5.4 (March 16, 2020)
 * Updated API calls & headers for Nintendo login step

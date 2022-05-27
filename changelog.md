@@ -1,6 +1,9 @@
 See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, updates for authentication and cookie generation, or other miscellaneous adjustments.
 
 ---
+#### v1.7.2 (May 27, 2022)
+* NSO app version/headers are now scraped from the iOS App Store rather than the Google Play Store due to updated design
+
 #### v1.7.1 (March 22, 2022)
 * Updated headers for Nintendo login step
 

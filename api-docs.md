@@ -86,7 +86,9 @@ No other data, such as any information about a user's account, a user's `id_toke
 
 ## Rate limits & error messages
 
-The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are globally limited to four per minute. If you receive an error, please wait ~30 seconds before trying again.
+**Update – July 2022:** The limit described below has been increased from 4 to 10 requests allowed per minute.
+
+The splatnet2statink API uses a [token bucket](https://en.wikipedia.org/wiki/Token_bucket) system to control traffic. Requests to the API are globally limited to ten per minute. If you receive an error, please wait ~30 seconds before trying again.
 
 If using splatnet2statink to access the API, please use an updated version, or an error will be returned. This prevents bad requests from being sent to Nintendo's servers (who also require the use of an updated version of the NSO app).
 

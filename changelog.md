@@ -1,6 +1,9 @@
 See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, updates for authentication and cookie generation, or other miscellaneous adjustments.
 
 ---
+##### v1.8.0 (August 1, 022)
+* Use imink instead of flapg API for cookie generation (increased stability)
+
 #### v1.7.2 (May 27, 2022)
 * NSO app version/headers are now scraped from the iOS App Store rather than the Google Play Store due to updated design
 

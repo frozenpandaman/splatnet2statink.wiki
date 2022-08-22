@@ -1,8 +1,16 @@
-**Update – February 2019:** This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
+# This API has been deprecated since v1.8.0 of splatnet2statink.
+
+### **Generation of `f` tokens is now done via the [imink API](https://github.com/JoneWang/imink/wiki/imink-API-Documentation).** Privacy policy [here](https://github.com/JoneWang/imink/wiki/Privacy-Policy).
+
+The information below is outdated, and preserved for archival purposes only. No calls need to be made to the s2s API or flapg API in order to use splatnet2statink.
+
+The s2s API endpoint is planned to go offline by the end of 2022.
 
 ---
 
-# splatnet2statink API documentation
+## splatnet2statink API documentation (OLD)
+
+Update – February 2019: This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
 
 **`POST https://elifessler.com/s2s/api/gen2`**
  * Request:

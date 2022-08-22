@@ -6,13 +6,19 @@ The information below is outdated, and preserved for archival purposes only. No 
 
 The s2s API endpoint is planned to go offline by the end of 2022.
 
----
+```
+
+
+
+
+
+```
 
 ## splatnet2statink API documentation (OLD)
 
 Update – February 2019: This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
 
-**`POST https://elifessler.com/s2s/api/gen2`**
+~~**`POST https://elifessler.com/s2s/api/gen2`**~~
  * Request:
     * Content-Type: `application/x-www-form-urlencoded`
     * User-Agent: `user_agent/version.num`
@@ -60,7 +66,7 @@ For more information, see https://github.com/ZekeSnider/NintendoSwitchRESTAPI.
 
 The splatnet2statink API must be used in conjunction with [@NexusMine](https://twitter.com/NexusMine)'s flapg API in order to generate `f` tokens. Please reach out for prior approval.
 
-**`GET https://flapg.com/ika2/api/login?public`**
+~~**`GET https://flapg.com/ika2/api/login?public`**~~
  * Headers:
     * `x-token`: Your `id_token`
     * `x-time`: Unix epoch timestamp

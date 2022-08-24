@@ -1,24 +1,28 @@
-# This API has been deprecated since v1.8.0 of splatnet2statink.
+# This API has been deprecated since v1.8.0 of splatnet2statink (released August 2022).
 
-### **Generation of `f` tokens is now done via the [imink API](https://github.com/JoneWang/imink/wiki/imink-API-Documentation).** Privacy policy [here](https://github.com/JoneWang/imink/wiki/Privacy-Policy).
+### **Generation of `f` tokens is now done via the [imink API](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)** ([privacy policy](https://github.com/JoneWang/imink/wiki/Privacy-Policy)).
 
-The information below is outdated, and preserved for archival purposes only. No calls need to be made to the s2s API or flapg API in order to use splatnet2statink.
+Information below is preserved for archival & documentation purposes, but _no calls need to be made_ to the s2s API (at elifessler.com) or flapg API (at flapg.com) in order to successfully use the splatnet2tatink script.
 
-The s2s API endpoint is planned to go offline by the end of 2022.
+---
 
-```
+☆★ The splatnet2statink API will remain online through the end of 2022 as it is currently used by various users & tools (Salmonia, NSO-RPC, Splatoon2StreamingWidget, older versions of nxapi and s2s, among others). **In January 2023, the s2s API endpoint is planned to be taken offline.**
 
-
-
-
+---
 
 ```
 
-## splatnet2statink API documentation (OLD)
 
-Update – February 2019: This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
 
-~~**`POST https://elifessler.com/s2s/api/gen2`**~~
+
+
+```
+
+## splatnet2statink API documentation _(DEPRECATED)_
+
+**Update – February 2019:** This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
+
+~~**`POST https://elifessler.com/s2s/api/gen2`**~~ **_(DEPRECATED)_**
  * Request:
     * Content-Type: `application/x-www-form-urlencoded`
     * User-Agent: `user_agent/version.num`
@@ -66,7 +70,7 @@ For more information, see https://github.com/ZekeSnider/NintendoSwitchRESTAPI.
 
 The splatnet2statink API must be used in conjunction with [@NexusMine](https://twitter.com/NexusMine)'s flapg API in order to generate `f` tokens. Please reach out for prior approval.
 
-~~**`GET https://flapg.com/ika2/api/login?public`**~~
+**`GET https://flapg.com/ika2/api/login?public`**
  * Headers:
     * `x-token`: Your `id_token`
     * `x-time`: Unix epoch timestamp

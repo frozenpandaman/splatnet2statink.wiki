@@ -8,7 +8,7 @@ See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/comm
 * Use imink instead of flapg API for cookie generation (increased stability)
 
 #### v1.7.2 (May 27, 2022)
-* NSO app version/headers are now scraped from the iOS App Store rather than the Google Play Store due to updated design
+* NSO app version is now scraped from the iOS App Store rather than Google Play due to updated design
 
 #### v1.7.1 (March 22, 2022)
 * Updated headers for Nintendo login step

@@ -1,7 +1,8 @@
-**Update – September 2018:** The v1.4.1 update to the Nintendo Switch Online app [targets a higher API level](https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html) due to requirements from Google – this prevents mitmproxy from working on Android 7.0 and above. Use an iOS device or an older version of Android (on either a real device or emulator, e.g. [Nox](https://www.bignox.com/)) to follow the instructions below. See [this gif](https://github.com/frozenpandaman/splatnet2statink/issues/62#issuecomment-436597005) for an example of how to easily and efficiently use the Nox emulator on a version running Android 5.1.1.
-
-**Update – April 2019**: As of the v1.5.0 update, the NSO app cannot be run on Android versions below 5.0.
-
+**Note:** The v1.4.1 update (released Sept. 2018) to the Nintendo Switch Online app [targets a higher API level](https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html) due to requirements from Google, which prevents mitmproxy from working on most Android 7.0+ devices. The v1.5.0 update (released Apr. 2019) also now prevents NSO from running on Android versions below 5.0. Therefore, mitmproxy can currently be run:
+ - On iOS devices
+ - On unrooted devices running Android 5.1.1 or 6.0 (either real or virtual/emulated)
+ - On rooted devices running Android 7.0 or higher, with mitmproxy installed into the system certificate store – [see Android Studio instructions](https://github.com/frozenpandaman/splatnet2statink/issues/62#issuecomment-436597005)
+ 
 ---
 
 The following method can be used to intercept your phone's traffic to grab your `iksm_session` cookie from the app.
@@ -22,7 +23,7 @@ The following method can be used to intercept your phone's traffic to grab your 
 
 5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download/install the certificate for your device (only needs to be done once). On iOS 10.3 and above, you'll also need to navigate to Settings > General > About > Certificate Trust Settings, and turn on trust under "Enable full trust for root certificates." For more information, see the [certificates page](https://docs.mitmproxy.org/stable/concepts-certificates/#installing-the-mitmproxy-ca-certificate-manually) on the mitmproxy docs website.
 
-6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en), [iOS](https://itunes.apple.com/us/app/nintendo-switch-online/id1234806557?mt=8)) on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
+6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca&hl=en), [iOS](https://apps.apple.com/us/app/nintendo-switch-online/id1234806557)) on your phone, log in if you have not done so previously, and click on Splatoon 2 under Game-Specific Services.
 
 7. In the mitmweb tab that opened before, look for any line that begins with `https://app.splatoon2.nintendo.net/api/`. Grab the cookie value from the Request tab (in the format `iksm_session=xxxxx` where `xxxxx` is your cookie). Copy and paste this into the script when prompted. (Or, if the script exits from an "Invalid token" error, enter it manually by opening `config.txt` and inputting `xxxxx` as the value for `cookie`.)
 

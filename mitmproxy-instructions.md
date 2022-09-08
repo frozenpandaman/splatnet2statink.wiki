@@ -1,3 +1,7 @@
+Slightly more up-to-date & detailed instructions available on the s3s wiki page: **https://github.com/frozenpandaman/s3s/wiki/mitmproxy-instructions**
+
+---
+
 **Note:** The v1.4.1 update (released Sept. 2018) to the Nintendo Switch Online app [targets a higher API level](https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html) due to requirements from Google, which prevents mitmproxy from working on most Android 7.0+ devices. The v1.5.0 update (released Apr. 2019) also now prevents NSO from running on Android versions below 5.0. Therefore, mitmproxy can currently be run:
  - On iOS devices
  - On unrooted devices running Android 5.1.1 or 6.0 (either real or virtual/emulated)

@@ -2,11 +2,13 @@
 
 ### **Generation of `f` tokens is now done via the [imink API](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)** ([privacy policy](https://github.com/JoneWang/imink/wiki/Privacy-Policy)).
 
-Information below is preserved for archival & documentation purposes, but _no calls need to be made_ to the s2s API (at elifessler.com) or flapg API (at flapg.com) in order to successfully use the splatnet2tatink script.
+Or, use one of [these tools](https://github.com/frozenpandaman/s3s#automatic) to generate tokens locally without calls to a third-party API.
+
+Information below is preserved for archival & documentation purposes, but _no calls need to be made_ to the s2s API (at elifessler.com) or flapg API (at flapg.com) in order to successfully use the splatnet2statink script.
 
 ---
 
-☆★ The splatnet2statink API will remain online through the end of 2022 as it is currently used by various users & tools (Salmonia, NSO-RPC, Splatoon2StreamingWidget, older versions of nxapi and s2s, among others). **In January 2023, the s2s API endpoint is planned to be taken offline.**
+☆★ The splatnet2statink API will remain online through the end of 2022 as it is currently used by various users & tools (Salmonia, NSO-RPC, Splatoon2StreamingWidget, older versions of nxapi and s2s, among others). **In January 2023, the s2s API endpoint will be taken offline.**
 
 ---
 

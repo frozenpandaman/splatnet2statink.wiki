@@ -20,9 +20,8 @@ See the links below for using splatnet2statink with other services:
 
 ### Docker
 
- * https://hub.docker.com/r/eownis/splatnet2statink/
+ * https://hub.docker.com/r/isseim/splatnet2statink
  * http://logiclover.hatenablog.jp/entry/2018/07/16/193607
- * https://github.com/kamiyaowl/splatnet2statink-docker
  * https://github.com/frozenpandaman/splatnet2statink/pull/36
 
 ### AWS Lambda

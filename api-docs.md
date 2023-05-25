@@ -1,14 +1,14 @@
-# This API has been deprecated since v1.8.0 of splatnet2statink (released August 2022).
+# This API is now offline.
 
 ### **Generation of `f` tokens is now done via the [imink API](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)** ([privacy policy](https://github.com/JoneWang/imink/wiki/Privacy-Policy)).
 
-Or, use one of [these tools](https://github.com/frozenpandaman/s3s#automatic) to generate tokens locally without calls to a third-party API.
+Alternatively, use one of [these tools](https://github.com/frozenpandaman/s3s#automatic) to generate tokens locally without calls to a third-party API.
 
-Information below is preserved for archival & documentation purposes, but _no calls need to be made_ to the s2s API (at elifessler.com) or flapg API (at flapg.com) in order to successfully use the splatnet2statink script.
+_No calls need to be made_ to the s2s API (at elifessler.com) or flapg API (at flapg.com) in order to successfully use the splatnet2statink script.
 
 ---
 
-☆★ The splatnet2statink API will remain online through the end of 2022 as it is currently used by various users & tools (Salmonia, NSO-RPC, Splatoon2StreamingWidget, older versions of nxapi and s2s, among others). **In January 2023, the s2s API endpoint will be taken offline.**
+☆★ The splatnet2statink API was **deprecated** since s2s v1.8.0 (released August 2022) and remained online through the end of the year due to its use by various users & tools (Salmonia, NSO-RPC, Splatoon2StreamingWidget, older versions of nxapi and s2s, among others). **In January 2023, the s2s API endpoint was taken offline.**
 
 ---
 
@@ -17,10 +17,10 @@ Information below is preserved for archival & documentation purposes, but _no ca
 
 
 
-
 ```
+## _THE INFORMATION BELOW IS OUTDATED & PRESERVED HERE FOR ARCHIVAL PURPOSES ONLY._
 
-## splatnet2statink API documentation _(DEPRECATED)_
+## splatnet2statink API documentation
 
 **Update – February 2019:** This API's function has changed and no longer generates `f` tokens directly; it must now be used in conjunction with the flapg API (described below). Please note the URL change from `/gen` to `/gen2`.
 

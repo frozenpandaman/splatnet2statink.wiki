@@ -1,6 +1,9 @@
 See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, updates for authentication and cookie generation, or other miscellaneous adjustments.
 
 ---
+#### v1.8.4 (May 26, 2023)
+* Updated imink API calls
+
 #### v1.8.2 (August 25, 2022)
 * Updated parameters used in API calls & Nintendo login step
 

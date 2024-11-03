@@ -1,6 +1,9 @@
 See the [[commit history|https://github.com/frozenpandaman/splatnet2statink/commits/master]] for more detailed changes, e.g. weapon/gear database updates, stage additions, I/O improvements, bugfixes, updates for authentication and cookie generation, or other miscellaneous adjustments.
 
 ---
+#### v1.8.6 (November 4, 2024)
+* NSO app version to use now gets fetched from f API
+
 #### v1.8.5 (March 12, 2024)
 * Updated regular expression parsing of URL parameters
 
